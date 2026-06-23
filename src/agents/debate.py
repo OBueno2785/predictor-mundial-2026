@@ -28,7 +28,7 @@ load_dotenv()
 # sonnet para los debatientes (cuota ~5x menor), opus para el Juez
 MODEL = os.environ.get("DEBATE_MODEL", "sonnet")
 MODEL_JUEZ = os.environ.get("DEBATE_MODEL_JUEZ", "opus")
-TIMEOUT_S = 600
+TIMEOUT_S = 300   # una llamada colgada degrada en 5 min, no 10
 MAX_WORKERS = 4
 
 

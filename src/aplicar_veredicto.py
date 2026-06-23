@@ -17,6 +17,7 @@ from src.agents import debate
 from src.agents.schemas import DELTA_MAX, VeredictoJuez
 from src.calibration import temperature
 from src.debate_match import DEBATES, build_context
+from src.model import dixon_coles
 from src.predict import OUT
 
 OUT_CAL = OUT / "calibration.json"

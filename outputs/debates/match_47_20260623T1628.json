@@ -1,0 +1,48 @@
+{
+ "partido": "Portugal vs Uzbekistan",
+ "fecha": "2026-06-23 17:00:00+00:00",
+ "prior": {
+  "xg_home": 1.8200030472110078,
+  "xg_away": 0.5739890983249367,
+  "p_home": 0.6700204315318867,
+  "p_draw": 0.22490373233608116,
+  "p_away": 0.10507583613203203
+ },
+ "odds": {
+  "p_home": 0.8414385659538284,
+  "p_draw": 0.1117490615080825,
+  "p_away": 0.046812372538089106,
+  "n_bookies": 24
+ },
+ "model_final": {
+  "p_home": 0.6700204315318867,
+  "p_draw": 0.22490373233608116,
+  "p_away": 0.10507583613203203
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.8293383471496089,
+  "p_draw": 0.11971996902232698,
+  "p_away": 0.05094168382806421,
+  "score_pred": "2-0",
+  "top_scores": "2-0 (16.7%); 1-0 (15.6%); 3-0 (11.5%)",
+  "xg_home": 2.31,
+  "xg_away": 0.55,
+  "p_home_by2": 0.5372,
+  "p_away_by2": 0.0133
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.0,
+  "delta_log_xg_away": 0.0,
+  "confianza": "baja",
+  "bajas_confirmadas": false,
+  "factores": [],
+  "resumen": "Degradado: error en debate: Command '['C:\\\\Users\\\\obueno\\\\AppData\\\\Roaming\\\\npm\\\\claude.CMD', '-p', '--output-format', 'json', '--model', 'sonnet', '--max-turns', '12', '--allowedTools', 'WebSearch,WebFetch']' timed out after 600 seconds"
+ },
+ "delta_aplicado": {
+  "home": 0.0,
+  "away": 0.0
+ },
+ "rondas": {},
+ "usage": {}
+}

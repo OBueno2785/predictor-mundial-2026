@@ -1,0 +1,48 @@
+{
+ "partido": "Panama vs Croatia",
+ "fecha": "2026-06-23 23:00:00+00:00",
+ "prior": {
+  "xg_home": 0.7193190448556183,
+  "xg_away": 2.2184373465754685,
+  "p_home": 0.10158318653342997,
+  "p_draw": 0.18703099817578656,
+  "p_away": 0.7113858152907833
+ },
+ "odds": {
+  "p_home": 0.1232593818414921,
+  "p_draw": 0.2100545984069684,
+  "p_away": 0.6666860197515394,
+  "n_bookies": 24
+ },
+ "model_final": {
+  "p_home": 0.10158318653342997,
+  "p_draw": 0.18703099817578656,
+  "p_away": 0.7113858152907833
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.1217942375036702,
+  "p_draw": 0.20849978345698886,
+  "p_away": 0.6697059790393409,
+  "score_pred": "0-2",
+  "top_scores": "0-2 (10.2%); 1-1 (9.8%); 0-3 (8.6%)",
+  "xg_home": 0.88,
+  "xg_away": 2.37,
+  "p_home_by2": 0.0366,
+  "p_away_by2": 0.4745
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.0,
+  "delta_log_xg_away": 0.0,
+  "confianza": "media",
+  "bajas_confirmadas": false,
+  "factores": [],
+  "resumen": "sin debate (cuota) - prior+mercado"
+ },
+ "delta_aplicado": {
+  "home": 0.0,
+  "away": 0.0
+ },
+ "rondas": {},
+ "usage": {}
+}

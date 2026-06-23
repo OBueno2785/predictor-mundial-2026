@@ -1,0 +1,58 @@
+{
+ "partido": "England vs Ghana",
+ "fecha": "2026-06-23 20:00:00+00:00",
+ "prior": {
+  "xg_home": 2.243909833372841,
+  "xg_away": 0.434879903452371,
+  "p_home": 0.7853162007774925,
+  "p_draw": 0.16110797298866483,
+  "p_away": 0.05357582623384272
+ },
+ "odds": {
+  "p_home": 0.8134038028194019,
+  "p_draw": 0.1300515642588935,
+  "p_away": 0.05654463292170463,
+  "n_bookies": 24
+ },
+ "model_final": {
+  "p_home": 0.7853162007774925,
+  "p_draw": 0.16110797298866483,
+  "p_away": 0.05357582623384272
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.8113302399368123,
+  "p_draw": 0.13229087372152845,
+  "p_away": 0.05637888634165931,
+  "score_pred": "2-0",
+  "top_scores": "2-0 (15.4%); 3-0 (13.1%); 1-0 (11.8%)",
+  "xg_home": 2.54,
+  "xg_away": 0.5,
+  "p_home_by2": 0.5994,
+  "p_away_by2": 0.0117
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.0,
+  "delta_log_xg_away": 0.0,
+  "confianza": "alta",
+  "bajas_confirmadas": false,
+  "factores": [],
+  "resumen": "Las dos únicas señales nuevas que el modelo no ve se compensan y son leves: Saka no parte de inicio pero está disponible desde el banco y Madueke (titular habitual) mantiene su puesto, mientras Tuchel confirma plantel completo sin lesiones; del lado de Ghana, Partey regresa tras el problema de visado de la J1 pero llega sin ritmo competitivo, lo que diluye su impacto. Kudus y Salisu están fuera de largo plazo y ya en el baseline del modelo. El mercado ya carga ligeramente más a England (81.3% vs 78.5%), pero por mandato no ajusto hacia él. Ninguna baja confirmada de titular con impacto neto: mantengo el prior."
+ },
+ "delta_aplicado": {
+  "home": 0.0,
+  "away": 0.0
+ },
+ "rondas": {
+  "ronda1": {
+   "Estadístico": "## Agente Estadístico — England vs Ghana\n\n### Coherencia prior vs datos observados\n\n**Ataque de England:** 1.8 GF/partido en los últimos 5, incluyendo 4-2 y 3-0 en el torneo. El prior de **2.24 xG** es consistente con eso. No hay inflación.\n\n**Defensa/ataque de Ghana:** 0.8 GF y 2.0 GC por partido. Goleada encajada ante Austria (1-5), derrotas ante Germany y Mexico. El prior de **0.43 xG para Ghana** es generoso si acaso — su único gol en el Mundial fue ante Panamá.\n\n**Gap mercado-modelo:** 2.8 pp adicionales al England (81.3% vs 78.5%), con descuento al empate (13% vs 16.1%). Diferencia pequeña, dentro del rango de variación normal entre casas. No indica información nueva significativa; probablemente refleja momentum reciente de England ponderado por el mercado.\n\n### Señales que busqué y no encontré\n\n- Lesiones de titulares clave: sin datos en el prompt\n- Rotaciones por clasificación asegurada: ambos equipos aún compiten, incentivos intactos\n- Condiciones de cancha o clima: cancha neutral en Boston, sin señal\n\n### Evaluación de narrativas posibles\n\n\"Ghana sorprendió a Panamá\" → Panamá es el peor equipo del grupo, sin valor predictivo contra England.\n\n\"England recibió 2 goles ante Croatia\" → ya absorbido en el xGC histórico que alimenta Dixon-Coles.\n\nLa forma reciente de ambos equipos no contradice el prior; lo confirma.\n\n---\n\n**POSICION: mantener prior — magnitud nula**",
+   "Plantel/Noticias": "---\n\n## Análisis: England vs Ghana — Agente de Plantel y Noticias\n\n### ENGLAND\n\n**Lesiones / disponibilidad:**\n- **Bukayo Saka (DA):** Problema en el tendón de Aquiles. No partirá de inicio; Noni Madueke mantiene su puesto. Saka disponible desde el banco. Impacto: moderado negativo en ataque.\n- **Declan Rice (MC):** Molestia lumbar/isquiotibial vs Croacia, pero confirmó que está \"deseando jugar\". Se espera titular. Sin riesgo real.\n- **Tino Livramento (LD):** Baja por lesión de pantorrilla antes del torneo, reemplazado por Trevoh Chalobah. Impacto mínimo (suplente).\n- **Suspensiones:** Ninguna.\n\n**XI probable:** Pickford; James, Konsa, Stones, O'Reilly; Anderson, Rice; Madueke, Bellingham, Gordon; Kane.\n\n**Estado del vestuario:** Excelente. Victoria 4-2 vs Croacia, Kane con 36 goles en Bundesliga esta temporada. Sin señal de conflicto interno.\n\n---\n\n### GHANA\n\n**Lesiones / bajas de largo plazo (ya incorporadas al torneo):**\n- **Mohammed Kudus:** Fuera del torneo completo (cuádriceps + recaída isquiotibial). Su ausencia es la mayor baja africana del Mundial; el modelo ya la ve en el rendimiento histórico de Ghana.\n- **Mohammed Salisu (CB):** Fuera del torneo (rotura de LCA en enero). Defensa central clave perdido.\n\n**Novedad crítica — Thomas Partey:**\n- Faltó al partido vs Panamá (J1) porque Canadá le denegó el visado de entrada por los cargos penales en curso en el Reino Unido (7 cargos de violación + agresión sexual; los niega y hay juicio pendiente).\n- Boston, EE.UU. → visado concedido. Partey declaró estar **\"listo para jugar\"** vs Inglaterra.\n- Queiroz **no confirmó públicamente** su titularidad en la rueda de prensa previa.\n- Alineación filtrada sugiere que **entraría de inicio** en el doble pivote/mediocentro.\n\n**Matiz de fitness:** Partey lleva toda la J1 sin competir. Posibles 90 minutos de titular tras semanas sin partido oficial —su agudeza y ritmo son una incógnita real.\n\n**Dilema Jordan Ayew:** Hay debate público y táctico sobre si el capitán debe seguir de inicio. Sin señal de conflicto interno; es ruido externo de prensa.\n\n**Suspensiones:** Ninguna.\n\n**XI probable Ghana:** Asare; Senaya, Adjetey, Opoku, Mensah; Yirenkyi, Partey, Sulemana; Nuamah, Ayew, Semenyo.\n\n---\n\n### Incentivos de grupo\n\nAmbos equipos con 3 pts. England lidera por GD (+2 vs +1). Una victoria de England los pone a 6 pts y prácticamente clasificados. Una victoria de Ghana los igualaría y les daría el H2H. Los dos salen a ganar: **sin efecto de rotación o relajación.**\n\n---\n\n### Síntesis de señales vs. prior\n\n| Factor | Dirección | Magnitud |\n|---|---|---|\n| Saka no titular | ↓ goles England | Leve |\n| Rice \"raring to go\" | Neutral | — |\n| Partey regresa | ↑ Ghana midfield | Leve |\n| Partey sin ritmo competitivo | ↓ impacto real Partey | Leve compensatorio |\n| Kudus/Salisu fuera | Ya en baseline del modelo | Nulo nuevo |\n| Ambiente vestuario England | Positivo, pero ya en forma | Neutral |\n\nLas dos señales más importantes (Saka fuera del XI de inicio, Partey potencialmente de regreso) **se compensan parcialmente**. El mercado ya está ligeramente más cargado a England (81.3%) que el modelo (78.5%), por lo que no hay divergencia relevante que explotar.\n\n**POSICION: mantener prior — magnitud nula**\n\n---\n\nSources:\n- [England injury list vs Ghana — Sports Mole](https://www.sportsmole.co.uk/football/england/world-cup-2026/injuries-and-suspensions/rice-saka-rashford-latest-england-injury-suspension-list-vs-ghana_599679.html)\n- [Partey 'ready' for England, visa issues — ESPN](https://www.espn.com/soccer/story/_/id/49147003/ghana-thomas-partey-ready-england-denied-entry-world-cup-opener)\n- [Partey misses opener after visa appeal rejected — ESPN](https://www.espn.com/soccer/story/_/id/49086399/thomas-partey-miss-ghana-world-cup-opener-visa-appeal-rejected)\n- [England vs Ghana predicted lineups — ESPN](https://www.espn.com/soccer/story/_/id/49142614/england-vs-ghana-predicted-line-ups-world-cup-2026)\n- [Kudus and Salisu miss World Cup — Graphic Online](https://www.graphic.com.gh/sports/sports-news/kudus-and-salisu-miss-world-cup-through-injury-as-ghana-names-provisional-squad.html)\n- [Jordan Ayew dilemma — ESPN](https://www.espn.com/espn/story/_/id/49142576/resolving-jordan-ayew-dilemma-other-areas-focus-ghana-vs-england)\n- [Livramento replaced by Chalobah — Sky Sports](https://www.skysports.com/football/news/12016/13554613/world-cup-2026-tino-livramento-suffers-hamstring-injury-and-replaced-by-trevoh-chalobah-in-england-squad)",
+   "Sentimiento": "---\n\n## Análisis de Sentimiento — England vs Ghana\n\n### England: clima eufórico y sin nubes\n\n**Prensa y declaraciones del cuerpo técnico:**\nTuchel en la previa declaró literalmente *\"It's bad news for Ghana because we will be very motivated\"* — lenguaje inusualmente agresivo para él, sugiere un vestuario con hambre real. Confirmó además que no hay ninguna lesión: *\"Everyone is available, everyone was in training\"* y que Saka está *\"getting better and better, no more pain\"* — la única duda que existía se disipa.\n\n**Narrativa mediática inglesa:** celebración moderada del 4-2 vs Croacia pero con autocrítica defensiva (\"wake-up call\"), lo cual es en realidad una señal positiva de madurez grupal. No hay ego ni exceso de confianza. El tono es de equipo que sabe que puede más.\n\n---\n\n### Ghana: baja psicológica notable por Kudus\n\n**Señal más fuerte del análisis:** Mohammed Kudus fue el centro creativo de Ghana durante cuatro años. Su baja por rotura de cuádriceps con recaída de isquio está confirmada en múltiples fuentes y es estructural, no táctica. Los medios ghaneses y el análisis pre-torneo coinciden en que *\"no other player in the squad replicates Kudus's ability to create and change matches\"*.\n\nA eso se suma la baja de Alexander Djiku y Mohammed Salisu — Ghana pierde piezas clave defensivamente también.\n\n**Señal de rendimiento visible:** contra Panamá, Ghana no registró **un solo disparo en el primer tiempo**. Ganaron con gol en el 90+. Eso no genera narrativa de equipo en racha — genera nerviosismo en la prensa local y escepticismo sobre si la victoria fue merecida.\n\n**Declaración de Queiroz:** sin declaraciones rimbombantes rastreables. El silencio mediático del camp ghanés ante England contrasta con el tono ofensivo de Tuchel.\n\n---\n\n### Veredicto de sentimiento\n\n| Dimensión | England | Ghana |\n|---|---|---|\n| Clima del vestuario | Elevado, sin fisuras | Apagado por bajas clave |\n| Presión mediática | Expectativa alta pero gestionada | Narrativa de \"sin Kudus somos menos\" |\n| Declaraciones técnico | Confiadas y directas | Discretas |\n| Fans | Optimistas | Resignadamente esperanzados |\n\nLa señal no es extrema —Ghana ganó su primer partido y tiene jugadores de calidad— pero el diferencial de clima entre ambos camps es verificable en varias fuentes y consistente. No hay nada que revierta el prior; hay algo que lo refuerza levemente.\n\n---\n\n**POSICION: favorecer local — magnitud leve**\n\n*(El prior ya captura la diferencia de calidad. El sentimiento añade un margen pequeño: England sin nubes de lesión ni moral, Ghana con la carga psicológica de la ausencia de su mejor jugador y una victoria poco convincente ante Panama.)*\n\n---\n\nSources:\n- [Tuchel urges England to improve defence — wake-up call](https://sportsworldghana.com/2026-fifa-world-cup-thomas-tuchel-urges-england-to-improve-defence-against-ghana-after-wake-up-call/)\n- [Ghana play with physicality, quality and speed — Tuchel](https://sportsworldghana.com/2026-fifa-world-cup-ghana-play-with-a-lot-of-physicality-quality-and-speed-thomas-tuchel/)\n- [Tuchel: no injury concerns ahead of Ghana clash](https://www.aninews.in/news/sports/football/fifa-world-cup-2026-thomas-tuchel-confirms-no-injury-concerns-for-england-ahead-of-ghana-clash20260623120433/)\n- [Mohammed Kudus ruled out of 2026 World Cup — beIN Sports](https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/mohammed-kudus-ruled-out-of-the-2026-world-cup-as-ghana-loses-one-of-its-biggest-stars-ahead-of-the-tournament-2026-05-26)\n- [England vs Ghana — Opta Analyst match preview](https://theanalyst.com/articles/england-vs-ghana-prediction-world-cup-2026-match-preview)"
+  }
+ },
+ "usage": {
+  "llamadas": 4,
+  "duracion_ms": 299591,
+  "turnos": 20
+ }
+}

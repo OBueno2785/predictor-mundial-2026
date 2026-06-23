@@ -1,6 +1,6 @@
 # Predicciones — Fase de Grupos Mundial 2026
 
-Generado: 2026-06-23 16:05 UTC · Modelo: Dixon-Coles (7957 partidos de entrenamiento, ventaja localía=0.226, rho=-0.0541)
+Generado: 2026-06-23 21:48 UTC · Modelo: Dixon-Coles (7957 partidos de entrenamiento, ventaja localía=0.226, rho=-0.0541)
 
 Probabilidades del prior estadístico calibrado. Los partidos marcados con **✓ panel** muestran la predicción final ajustada por el debate multiagente + cuotas de mercado (job T-60 min antes del kickoff).
 
@@ -121,7 +121,7 @@ Probabilidades del prior estadístico calibrado. Los partidos marcados con **✓
 | 23 | 17-06 17:00 | Portugal vs DR Congo | 75% | 17% | 8% | 2.1-0.5 | 2-0 | 2-0 (16.4%); 1-0 (15.8%); 3-0 (11.0%) | 1-1 | ✓ panel |
 | 24 | 18-06 02:00 | Uzbekistan vs Colombia | 10% | 20% | 70% | 0.6-1.8 | 0-1 | 0-1 (17.8%); 0-2 (15.7%); 1-2 (9.7%) | 1-3 | ✓ panel |
 | 47 | 23-06 17:00 | Portugal vs Uzbekistan | 67% | 23% | 11% | 1.8-0.6 | 1-0 | 1-0 (16.1%); 2-0 (15.1%); 1-1 (10.0%) | — | — |
-| 48 | 24-06 02:00 | Colombia vs DR Congo | 60% | 27% | 13% | 1.5-0.6 | 1-0 | 1-0 (18.8%); 2-0 (14.4%); 0-0 (13.5%) | — | — |
+| 48 | 24-06 02:00 | Colombia vs DR Congo | 62% | 24% | 14% | 1.7-0.6 | 1-0 | 1-0 (15.9%); 2-0 (14.0%); 1-1 (10.8%) | — | ✓ panel |
 | 71 | 27-06 23:30 | Colombia vs Portugal | 33% | 28% | 39% | 1.2-1.4 | 1-1 | 1-1 (13.2%); 0-1 (9.5%); 1-2 (8.6%) | — | — |
 | 72 | 27-06 23:30 | DR Congo vs Uzbekistan | 31% | 39% | 29% | 0.7-0.7 | 0-0 | 0-0 (24.7%); 1-0 (16.9%); 0-1 (16.1%) | — | — |
 
@@ -131,7 +131,7 @@ Probabilidades del prior estadístico calibrado. Los partidos marcados con **✓
 |---|---|---|---|---|---|---|---|---|---|---|
 | 21 | 17-06 23:00 | Ghana vs Panama | 39% | 30% | 30% | 1.3-1.1 | 1-1 | 1-1 (14.4%); 1-0 (10.6%); 0-0 (9.7%) | 1-0 | ✓ panel |
 | 22 | 17-06 20:00 | England vs Croatia | 56% | 26% | 18% | 1.6-0.8 | 1-0 | 1-0 (14.4%); 1-1 (12.0%); 2-0 (11.7%) | 4-2 | ✓ panel |
-| 45 | 23-06 20:00 | England vs Ghana | 78% | 16% | 5% | 2.2-0.4 | 2-0 | 2-0 (17.3%); 1-0 (15.0%); 3-0 (12.9%) | — | — |
-| 46 | 23-06 23:00 | Panama vs Croatia | 10% | 19% | 71% | 0.7-2.2 | 0-2 | 0-2 (13.0%); 0-1 (11.3%); 0-3 (9.6%) | — | — |
+| 45 | 23-06 20:00 | England vs Ghana | 81% | 13% | 6% | 2.5-0.5 | 2-0 | 2-0 (15.4%); 3-0 (13.1%); 1-0 (11.8%) | — | ✓ panel |
+| 46 | 23-06 23:00 | Panama vs Croatia | 12% | 21% | 67% | 0.9-2.4 | 0-2 | 0-2 (10.2%); 1-1 (9.8%); 0-3 (8.6%) | — | ✓ panel |
 | 67 | 27-06 21:00 | Panama vs England | 4% | 12% | 84% | 0.5-2.7 | 0-2 | 0-2 (15.6%); 0-3 (14.0%); 0-1 (11.3%) | — | — |
 | 68 | 27-06 21:00 | Croatia vs Ghana | 64% | 23% | 13% | 1.9-0.7 | 1-0 | 1-0 (14.1%); 2-0 (13.5%); 1-1 (10.6%) | — | — |

@@ -1,0 +1,48 @@
+{
+ "partido": "Colombia vs DR Congo",
+ "fecha": "2026-06-24 02:00:00+00:00",
+ "prior": {
+  "xg_home": 1.4925121296129227,
+  "xg_away": 0.5498082746787635,
+  "p_home": 0.5986542194801938,
+  "p_draw": 0.2716295924252214,
+  "p_away": 0.1297161880945849
+ },
+ "odds": {
+  "p_home": 0.6219597021274945,
+  "p_draw": 0.23743672380827874,
+  "p_away": 0.14060357406422663,
+  "n_bookies": 22
+ },
+ "model_final": {
+  "p_home": 0.5986542194801938,
+  "p_draw": 0.2716295924252214,
+  "p_away": 0.1297161880945849
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.6202437310099955,
+  "p_draw": 0.2398652123524569,
+  "p_away": 0.1398910566375476,
+  "score_pred": "1-0",
+  "top_scores": "1-0 (15.9%); 2-0 (14.0%); 1-1 (10.8%)",
+  "xg_home": 1.68,
+  "xg_away": 0.64,
+  "p_home_by2": 0.3571,
+  "p_away_by2": 0.0361
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.0,
+  "delta_log_xg_away": 0.0,
+  "confianza": "media",
+  "bajas_confirmadas": false,
+  "factores": [],
+  "resumen": "sin debate (cuota) - prior+mercado"
+ },
+ "delta_aplicado": {
+  "home": 0.0,
+  "away": 0.0
+ },
+ "rondas": {},
+ "usage": {}
+}
