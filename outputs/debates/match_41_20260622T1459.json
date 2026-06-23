@@ -1,0 +1,73 @@
+{
+ "partido": "Norway vs Senegal",
+ "fecha": "2026-06-23 00:00:00+00:00",
+ "prior": {
+  "xg_home": 1.5462686133687888,
+  "xg_away": 1.025302282839005,
+  "p_home": 0.4872226156761912,
+  "p_draw": 0.2680043541379503,
+  "p_away": 0.24477303018585841
+ },
+ "odds": {
+  "p_home": 0.4360799113569366,
+  "p_draw": 0.2765907040232644,
+  "p_away": 0.2873293846197991,
+  "n_bookies": 24
+ },
+ "model_final": {
+  "p_home": 0.5178022250146139,
+  "p_draw": 0.26201043074377867,
+  "p_away": 0.22018734424160738
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.4417355498050843,
+  "p_draw": 0.27559823602582145,
+  "p_away": 0.2826662141690944,
+  "score_pred": "1-1",
+  "top_scores": "1-1 (12.7%); 2-1 (7.8%); 1-2 (7.6%)",
+  "xg_home": 1.77,
+  "xg_away": 1.3,
+  "p_home_by2": 0.2637,
+  "p_away_by2": 0.1119
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.04,
+  "delta_log_xg_away": -0.06,
+  "confianza": "media",
+  "bajas_confirmadas": false,
+  "factores": [
+   "Disfunción organizativa de Senegal documentada en 6+ fuentes (contrato del DT sin firmar hasta feb-2026, bonos bloqueados, condiciones de hotel/comida deficientes que persisten durante el torneo): conflicto interno estructural que el mercado probablemente no precificó del todo y que erosiona cohesión, no captado por la forma reciente",
+   "Dinámica de partido abierto: Senegal con urgencia máxima ('es una final', 0 pts, -2 DG) presiona alto y expone su espalda -> Haaland en pico de forma ataca espacios al contragolpe; favorece ritmo de gol de Norway sin reflejar el desequilibrio de incentivos ya precificado",
+   "Norway sin bajas y con doble recuperación defensiva (Ryerson, Wolfe); campamento eufórico y cohesionado tras 4-1 a Iraq"
+  ],
+  "resumen": "Mantengo cerca del prior con ajuste leve: la señal no precificada es la disfunción organizativa documentada de Senegal (no la urgencia deportiva, que el mercado ya absorbió 24.5%->28.7%) y la dinámica de partido abierto que beneficia el contragolpe noruego. Ningún titular lesionado/suspendido confirmado, por eso bajas_confirmadas=false. +0.04 a Norway, -0.06 a Senegal."
+ },
+ "delta_aplicado": {
+  "home": 0.04,
+  "away": -0.06
+ },
+ "rondas": {
+  "ronda1": {
+   "Estadístico": "## Agente Estadístico — Norway vs Senegal\n\n### Defensa del prior\n\nEl modelo asigna Norway 48.7% con xG 1.55–1.03. Los datos de forma reciente **no contradicen esto**:\n\n- Norway promedia 1.8 GF / 1.0 GC en los últimos 5. Senegal 1.6 GF / 1.4 GC. La asimetría ofensiva/defensiva es coherente con el xG del modelo.\n- Senegal suma 2W–1D–2L en los últimos 5, con las dos derrotas ante rivales de nivel comparable o superior (USA 2-3, Francia 1-3). Norway tiene 3W–2D–0L contra rivales de nivel similar.\n\n### Gap modelo vs mercado\n\nEl mercado está +4.2pp hacia Senegal respecto al prior (24.5% → 28.7%). Eso requiere justificación cuantificable. Sin información concreta sobre bajas relevantes en Norway o recuperaciones clave en Senegal, ese gap es ruido de mercado o narrativa de \"necesidad de ganar\".\n\n### Sobre los incentivos de grupo\n\nSenegal necesita ganar es un hecho. Pero los datos históricos no muestran que equipos en situación de eliminación rindan sistemáticamente por encima de su nivel de calidad esperado — a menudo ocurre lo contrario (mayor presión, menor estructura táctica). Norway con más margen puede jugar con bloque bajo y explotar contraataques con Haaland, lo cual es una ventaja táctica real en este contexto.\n\n### Señal nueva\n\nNinguna identificada en los datos provistos. La diferencia de xG (0.52 a favor de Norway) está respaldada por la forma reciente. No veo razón para mover el prior.\n\n---\n\n**POSICION: mantener prior — magnitud nula**",
+   "Plantel/Noticias": "---\n\n## Análisis: Norway vs Senegal — Agente de Plantel y Noticias\n\n### 1. Lesiones y suspensiones\n\n**Norway — sin bajas.** Doble boost defensivo confirmado: Julian Ryerson y David Möller Wolfe, que arrastraban molestias leves tras el partido vs Iraq, se recuperaron y estarán disponibles. Sin nuevas bajas post-party.\n*Fuente: [Sports Mole – Predicted Norway XI vs Senegal](https://www.sportsmole.co.uk/football/norway/world-cup-2026/predicted-lineups/double-defensive-boost-for-solbakken-predicted-norway-xi-vs-senegal_599672.html)*\n\n**Senegal — sin bajas confirmadas.** Ismaila Sarr recibió un pisotón de Saliba vs Francia (96') pero completó el partido bajo la nueva regla de 1 minuto fuera; no hay reporte de lesión posterior.\n*Fuente: [Sports Mole – Team News Norway vs Senegal](https://www.sportsmole.co.uk/football/norway/world-cup-2026/team-news/norway-vs-senegal-injury-suspension-list-predicted-xis--world-cup-2026_599675.html)*\n\n### 2. Alineaciones probables\n\n**Norway:** Nyland; Ryerson, Heggem, Ajer, Wolfe; Odegaard, Berge, Aursnes; Sørloth, **Haaland**, Nusa. Solbakken mantiene el XI del 4-1 vs Iraq.\n\n**Senegal:** Mendy; Diatta, Koulibaly, Niakhate, Diouf; Camara, I.Gueye, P.Gueye; Sarr, **Jackson, Mané**. Debate abierto: ¿Ibrahim Mbaye (18 años, PSG) entra de inicio? Thiaw aún no lo ha confirmado.\n*Fuente: [Sports Mole – Predicted Senegal XI](https://www.sportsmole.co.uk/football/senegal/world-cup-2026/predicted-lineups/will-mbaye-start-after-record-breaking-goal-predicted-senegal-xi-vs-norway_599673.html)*\n\n### 3. Estado de los jugadores clave\n\n- **Haaland:** Completamente sano, en pico de forma. Marcó dos goles en los primeros 43' vs Iraq. Solbakken lo declaró \"el mejor goleador del mundo\". Publicó imágenes de entrenamiento esta semana. Sin señales de fatiga ni gestión de cargas.\n*Fuente: [Big News Network – Haaland training snippets](https://www.bignewsnetwork.com/news/279136683/fifa-world-cup-2026-norway-erling-haaland-shares-training-snippets-ahead-of-senegal-clash)*\n\n- **Mané (34 años, Al Nassr):** En plantilla y disponible; sin reporte de lesión actual. En Qatar 2022 se perdió el torneo por lesión — en 2026 llega entero pero con edad avanzada y ritmo de Liga Saudí.\n\n- **Ibrahim Mbaye:** 18 años, entró como suplente vs Francia, marcó en el 95' y se convirtió en el africano más joven en anotar en un Mundial. Alta presión mediática sobre si arranca.\n*Fuente: [Africa Soccer – Ibrahim Mbaye youngest African scorer](https://africasoccer.com/world-cup-2026-senegal-talent-ibrahim-mbaye-becomes-youngest-african-goalscorer-in-tournament-history/)*\n\n### 4. Conflictos internos\n\nNada relevante en ninguno de los dos equipos. Las referencias a sanciones CAF a Senegal son residuales de la AFCON previa y no afectan esta convocatoria.\n\n### 5. Fatiga\n\nAmbos jugaron el 16-jun. Son **7 días completos** de descanso — factor neutral para los dos.\n\n### 6. Incentivos de grupo (factor clave)\n\nEste es el dato que el modelo no puede ver:\n\n- **Senegal** lleva 0 pts y –2 DG. Su DT Pape Thiaw declaró públicamente que el partido es **\"una final para nosotros\"** y que \"no pueden permitirse errores\". Jugarán con urgencia máxima, probablemente presionando alto y arriesgando líneas más abiertas.\n*Fuente: [CAF Online – Thiaw 'must avoid mistakes'](https://www.cafonline.com/fifa-world-cup/news/world-cup-2026-senegal-must-avoid-mistakes-against-norway-says-thiaw/)*\n\n- **Norway** tiene 3 pts y +3 DG. Un empate los deja con opciones reales de clasificar. No hay presión de ganar. Solbakken no tiene motivos para arriesgar la estructura defensiva, y puede replegarse para absorber y contraatacar con Haaland.\n\n**Desequilibrio de incentivos:** Senegal empuja → abre espacios → Haaland puede hacer daño. El partido tiene estructura de **\"equipo desesperado vs bloque sólido con arma letal al contragolpe\"** — una dinámica que históricamente tiende a generar más goles totales que el promedio de un enfrentamiento equilibrado.\n\n---\n\n### Resumen para el panel\n\n| Factor | Norway | Senegal |\n|---|---|---|\n| Bajas titulares | Ninguna | Ninguna |\n| Forma reciente | Excelente (4-1 Iraq) | Débil (0-3 pts, –2 DG) |\n| Estrella en forma | Haaland en pico | Mané a media máquina (34 a., Saudi) |\n| Incentivo | Cómodo — empate alcanza | Urgencia máxima — \"es una final\" |\n| Presión psicológica | Baja | Alta |\n\nEl mercado ya absorbió parte de la señal de incentivos (Senegal pasa de 24.5% a 28.7% en el mercado vs el modelo). La señal residual que el mercado puede no haber capturado del todo es la **dinámica de partido abierto**: Senegal necesita goles → presiona → expone su espalda → Haaland ataca espacios. Eso favorece más goles totales más que mover el resultado en dirección Senegal.\n\n**POSICION: más goles — magnitud leve**\n\n---\n\nSources:\n- [Sports Mole – Predicted Norway XI](https://www.sportsmole.co.uk/football/norway/world-cup-2026/predicted-lineups/double-defensive-boost-for-solbakken-predicted-norway-xi-vs-senegal_599672.html)\n- [Sports Mole – Predicted Senegal XI](https://www.sportsmole.co.uk/football/senegal/world-cup-2026/predicted-lineups/will-mbaye-start-after-record-breaking-goal-predicted-senegal-xi-vs-norway_599673.html)\n- [Sports Mole – Team News injury/suspension](https://www.sportsmole.co.uk/football/norway/world-cup-2026/team-news/norway-vs-senegal-injury-suspension-list-predicted-xis--world-cup-2026_599675.html)\n- [Big News Network – Haaland training](https://www.bignewsnetwork.com/news/279136683/fifa-world-cup-2026-norway-erling-haaland-shares-training-snippets-ahead-of-senegal-clash)\n- [Africa Soccer – Mbaye youngest scorer](https://africasoccer.com/world-cup-2026-senegal-talent-ibrahim-mbaye-becomes-youngest-african-goalscorer-in-tournament-history/)\n- [CAF Online – Thiaw vs Norway](https://www.cafonline.com/fifa-world-cup/news/world-cup-2026-senegal-must-avoid-mistakes-against-norway-says-thiaw/)\n- [Flashscore – Thiaw \"final\"](https://www.flashscore.com/news/pape-thiaw-says-senegal-can-t-afford-mistakes-against-norway-in-world-cup-final/IZNbbBKN/)",
+   "Sentimiento": "---\n\n## Agente de Sentimiento — Norway vs Senegal\n\n### Norway\n\nEl campamento noruego es el polo opuesto de la tensión. La prensa escandinava y la cobertura internacional están en modo eufórico: primera victoria en un Mundial en 28 años (4-1 a Irak), Haaland con dos goles en su debut absoluto, y el propio jugador publicando recortes de entrenamiento con tono relajado y confiado antes del partido. FIFA.com publicó una entrevista donde Haaland describe el equipo como \"muy cohesionado y sin miedo\". No se detecta ni una sola nota de tensión interna, presión externa negativa ni distracción de ningún tipo.\n\n**Señal: euforia verificable, sin contrapeso.**\n\n---\n\n### Senegal\n\nAquí hay material concreto y multifuente:\n\n| Problema | Fuente | Estado |\n|---|---|---|\n| Entrenador Pape Thiaw sin contrato desde feb-2026, amenazó boycot | ESPN, Africa Top Sports, Elbotola | \"Resuelto\" según la federación |\n| Bonificaciones de clasificación bloqueadas | Sport News Africa | No confirmada resolución |\n| Condiciones del hotel y comida (\"mediocre\"), jugadores pidiendo comida por su cuenta | Football Transfers, Morocco World News | Persiste durante el torneo |\n| Intervención gubernamental necesaria para evitar crisis total | Blueprint Nigeria, Telecom Asia | Pre-torneo |\n\nLa federación y Thiaw declaran que \"todo está arreglado\", pero la variedad y amplitud de los problemas (económicos, logísticos, contractuales, alimentarios) apunta a una disfunción organizativa estructural que difícilmente se resuelve en semanas. La derrota 3-1 ante Francia ya impone presión deportiva real: Senegal necesita resultado positivo o queda en posición muy comprometida.\n\nHay un artículo de FIFA.com titulado \"Senegal confident they can bounce back\" que representa el mensaje oficial del equipo, pero contrasta directamente con la cobertura externa de varios medios africanos e internacionales de credibilidad sólida.\n\n---\n\n### Contraste de clima\n\n- **Norway**: euforia nacional, sin distracciones, Haaland con hambre visible.\n- **Senegal**: presión acumulada (resultado + caos organizativo) con unidad del grupo en duda, no por talento sino por ambiente burocrático adverso.\n\nLa señal es verificable en seis fuentes independientes. El nivel de disfunción es superior al ruido habitual de una selección africana en torneo.\n\n---\n\n**POSICION: favorecer local — magnitud moderada**\n\n---\n\n**Fuentes:**\n- [Haaland training snippets ahead of Senegal – Big News Network](https://www.bignewsnetwork.com/news/279136683/fifa-world-cup-2026-norway-erling-haaland-shares-training-snippets-ahead-of-senegal-clash)\n- [Proud Erling Haaland on World Cup debut – FIFA.com](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/erling-haaland-debut-norway-iraq)\n- [Senegal confident they can bounce back – FIFA.com](https://www.fifa.com/en/articles/senegal-confident-they-can-bounce-back)\n- [Crisis rocks Senegal's 2026 WC campaign – Blueprint Nigeria](https://blueprint.ng/crisis-rocks-senegals-2026-world-cup-campaign/)\n- [Pape Thiaw contract standoff – Africa Top Sports](https://en.africatopsports.com/senegal-world-cup-preparations-thrown-into-chaos-amid-pape-thiaw-contract-standoff/)\n- [Thiaw: matter of principle and respect – ESPN](https://www.espn.com/espn/story/_/id/49136952/senegal-pape-thiaw-federation-world-cup-administration-payment-principle-respect)\n- [Behind the scenes Senegal WC – Sport News Africa](https://sportnewsafrica.com/en/posts/2026-world-cup-bonuses-accommodation-coach-without-a-contract-behind-the-scenes-of-the-lions-of-senegal)\n- [Coach contract + food chaos – Football Transfers](https://www.footballtransfers.com/en/transfer-news/world-fifa-club-world-cup/2026/06/senegal-world-cup-chaos-camp-hit-by-contract-issues-and-mediocre-food)\n- [Senegal in spotlight for wrong reasons – Morocco World News](https://www.moroccoworldnews.com/2026/06/322980/senegal-in-world-cup-spotlight-for-wrong-reasons-no-coach-contract-no-chef-and-brewing-tensions/)"
+  }
+ },
+ "usage": {
+  "llamadas": 4,
+  "duracion_ms": 271653,
+  "turnos": 19
+ },
+ "override_bajas": false,
+ "model_rates": {
+  "lam": 1.7387629273939231,
+  "mu": 1.0216391778203855,
+  "rho": -0.05407432112585902
+ },
+ "reblend": {
+  "T": 1.00490720654076,
+  "w_market": 0.93,
+  "override_bajas": false
+ }
+}

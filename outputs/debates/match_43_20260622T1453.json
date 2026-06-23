@@ -1,0 +1,72 @@
+{
+ "partido": "Argentina vs Austria",
+ "fecha": "2026-06-22 17:00:00+00:00",
+ "prior": {
+  "xg_home": 1.4973817139682326,
+  "xg_away": 0.5520511428336172,
+  "p_home": 0.5992932927288066,
+  "p_draw": 0.2709062179246707,
+  "p_away": 0.1298004893465227
+ },
+ "odds": {
+  "p_home": 0.6593229420596035,
+  "p_draw": 0.21888788753818886,
+  "p_away": 0.12178917040220769,
+  "n_bookies": 24
+ },
+ "model_final": {
+  "p_home": 0.6189111633447089,
+  "p_draw": 0.2589561714706052,
+  "p_away": 0.12213266518468596
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.656404369274253,
+  "p_draw": 0.2217322465759392,
+  "p_away": 0.12186338414980774,
+  "score_pred": "1-0",
+  "top_scores": "1-0 (15.4%); 2-0 (14.6%); 1-1 (10.0%)",
+  "xg_home": 1.81,
+  "xg_away": 0.61,
+  "p_home_by2": 0.3987,
+  "p_away_by2": 0.0301
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.05,
+  "delta_log_xg_away": 0.0,
+  "confianza": "media",
+  "bajas_confirmadas": false,
+  "factores": [
+   "Austria pierde a Stefan Posch (lateral derecho, mandíbula rota en debut) y lo reemplaza Konrad Laimer, centrocampista reconvertido fuera de posición: vulnerabilidad táctica real en el costado donde opera Messi, info no modelizada por el prior",
+   "Argentina llega con su mejor XI (Montiel→Molina es recuperación de titular natural, no baja)"
+  ],
+  "resumen": "Ajuste leve al alza del ritmo de gol de Argentina por una señal nueva y concreta que el modelo no ve: el lateral derecho austríaco será Laimer reconvertido tras la baja de Posch, debilidad posicional justo en la banda de Messi. No amplifico más porque la baja es probable (no 100% confirmada) y Rangnick puede mitigarla estructuralmente; Baumgartner ya estaba ausente en el debut (no es factor nuevo). Sin señal sobre Argentina más allá de su XI completo, dejo su delta defensivo/ofensivo propio en cero. No muevo nada hacia el mercado: el delta refleja solo la información de plantel no precificada por el prior."
+ },
+ "delta_aplicado": {
+  "home": 0.05,
+  "away": 0.0
+ },
+ "rondas": {
+  "ronda1": {
+   "Estadístico": "## Análisis — Agente Estadístico\n\n**Gap mercado vs modelo**\n\nEl mercado asigna +6.0pp adicionales a Argentina (65.9% vs 59.9%) y descuenta –5.2pp del empate (21.9% vs 27.1%). Ese desplazamiento es material y merece escrutinio antes de seguirlo ciegamente.\n\n**¿La forma reciente justifica el ajuste?**\n\nArgentina: 5-0-0, 15 GF / 1 GC. Impresionante en número crudo, pero los cinco rivales —Algeria, Islandia, Honduras, Zambia, Mauritania— están en el percentil bajo del ranking FIFA. El modelo Dixon-Coles ya internaliza el rating del oponente al calibrar el ataque/defensa de Argentina. Inflar el prior por goleadas contra equipos débiles sería doble conteo.\n\nAustria: 4-1-0, 11 GF / 3 GC. Rango de rivales también modesto (Jordania, Túnez, Corea del Sur, Ghana). Sin señal de colapso defensivo ni problema ofensivo estructural.\n\n**Incentivos de grupo**\n\nAmbos tienen 3 pts con opciones vivas en cualquier resultado. No hay asimetría de incentivos que empuje a uno a especular y al otro a cerrarse.\n\n**Hipótesis sobre el gap de mercado**\n\nEl sesgo de \"campeón vigente + estrella mediática\" es conocido en mercados de fútbol: el público sobrepondera narrativa. La diferencia de –5pp en el empate es exactamente donde suele aparecer ese sesgo: se vende el empate para comprar la victoria del favorito. Sin información externa nueva (lesiones, clima, formación) que justifique el movimiento, la navaja de Occam apunta a sesgos de mercado, no a información fundamental.\n\n**Señales buscadas y no encontradas**\n\n- Lesiones o ausencias confirmadas: no informadas\n- Condiciones de cancha o clima extremo: no informadas\n- Contexto táctico diferencial (rotaciones, partido de descanso): no informado\n\nSin esas señales, el prior es la mejor estimación disponible.\n\n---\n\nPOSICION: mantener prior — magnitud nula",
+   "Plantel/Noticias": "---\n\n## Agente de Plantel y Noticias — Argentina vs Austria (22-jun-2026)\n\n### Argentina\n\n**Bajas confirmadas**\n- **Gonzalo Montiel** (lateral derecho): descartado por distensión de isquiotibial. Lo reemplaza **Nahuel Molina**, que es de hecho el titular natural. Impacto: **nulo** en términos de calidad, es una recuperación de alineación estándar.\n\n**Titulares disponibles**\n- **Lionel Messi**: fit. Volvió y marcó hat-trick vs Argelia. Sin dudas.\n- **Emiliano Martínez**: fit. Juega.\n- **Once confirmado** (Scaloni no haría más cambios): Dibu Martínez; Molina, Romero, L. Martínez, Medina; De Paul, Mac Allister, Enzo; Almada, Messi, Lautaro. Scaloni barajó dar entrada a Julián Álvarez (Lautaro no brilló vs Argelia) pero mantiene el XI.\n\n**Conflictos / fatiga**: sin señal. Cinco días de descanso desde el partido vs Argelia. Sin viaje significativo (mismo país).\n\n---\n\n### Austria\n\n**Bajas relevantes**\n- **Stefan Posch** (lateral derecho): mandíbula rota en el debut vs Jordania. No requiere cirugía, pero es **baja probable**. Lo cubre **Konrad Laimer**, que es centrocampista de vocación. Esto es información que el modelo no ve: el lateral derecho austríaco llega reconvertido y fuera de posición — vulnerabilidad táctica real frente a Messi y el costado izquierdo argentino.\n- **Christoph Baumgartner**: baja para todo el torneo (lesión previa). Ya ausente en el debut, por lo que Austria sin él marcó 3 goles; no es factor nuevo, pero sí reduce opciones creativas.\n- **Florian Grillitsch / Patrick Wimmer**: molestias musculares, probable suplentes o fuera.\n\n**Titulares disponibles**\n- **David Alaba**: regresa de lesión de rodilla que lo eliminó de la Euro 2024. Jugó el debut. Fit y capitán — factor positivo para Austria vs cualquier proyección que lo diera como dudoso.\n- **Marcel Sabitzer**: disponible, motor ofensivo.\n\n**Alineación proyectada Austria** (4-2-3-1): A. Schlager; Laimer, Lienhart, Alaba, Mwene; Seiwald, X. Schlager; Schmid, Chukwuemeka, Sabitzer; Kalajdžić.\n\n**Conflictos / fatiga**: sin señal. Mismo descanso (5 días desde Jordania).\n\n---\n\n### Incentivos de grupo\n\nAmbos equipos tienen 3 puntos y clasificación abierta. No hay asimetría de incentivos: ninguno está obligado a arriesgar todo ni tiene razón para guardar jugadores. Factor **neutro**.\n\n---\n\n### Síntesis\n\nLa señal nueva más importante es **Laimer de lateral derecho en Austria**: es una debilidad posicional real, justo en el costado donde Messi opera. Argentina llega con su mejor once (Montiel → Molina es mejora, no baja). El mercado ya amplió 6pp respecto al modelo (~66% vs ~60%); los datos de plantel **justifican parte de esa diferencia** pero no empujan más allá: la vulnerabilidad de Laimer es real pero manejable en un equipo bien estructurado tácticamente por Rangnick.\n\n**POSICION: favorecer local (Argentina) — magnitud leve**\n*(el plantel confirma la ventaja que el mercado ya incorporó; sin señal nueva que justifique amplificarla más)*\n\n---\n\nSources:\n- [Sports Mole – Team News & Predicted XIs](https://www.sportsmole.co.uk/football/argentina/world-cup-2026/team-news/argentina-vs-austria-injury-suspension-list-predicted-xis_599707.html)\n- [Sports Mole – Scaloni facing lineup dilemma](https://www.sportsmole.co.uk/football/argentina/world-cup-2026/news/argentina--scaloni-facing-lineup-dilemma-despite-world-cup-win-over-algeria_599752.html)\n- [beIN Sports – Scaloni last-minute changes](https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles/scaloni-makes-last-minute-changes-to-the-argentine-national-team-against-the-austrian-team-in-the-2026-fifa-world-cup-2026-06-22)\n- [SI.com – Argentina Predicted Lineup](https://www.si.com/soccer/argentina-predicted-lineup-vs-austria-world-cup-6-22-26)\n- [RotoWire – Preview & Team News](https://www.rotowire.com/soccer/article/argentina-vs-austria-preview-predicted-lineups-team-news-tactical-analysis-2026-world-cup-group-j-119066)",
+   "Sentimiento": "---\n\n## Agente de Sentimiento — Argentina vs Austria · 22-jun-2026\n\n### Argentina\n\n**Euforia verificable en múltiples fuentes.** El 3-0 a Argelia incluyó hat-trick de Messi que lo dejó empatado con Klose como máximo goleador histórico de Mundiales (16 goles). La prensa argentina y la anglosajona cubren el hecho como un momento histórico; Scaloni se emocionó en rueda de prensa previa al debut, señal de cohesión emocional del grupo. La preocupación por el isquiotibial de Messi —que generó semanas de incertidumbre— se disipó completamente: jugó y brilló. El equipo llega con confianza máxima, sin lesiones reportadas y sin ruido interno visible.\n\n**Señal: positiva, fuerte para Argentina.**\n\n---\n\n### Austria\n\n**Dos capas de señal negativa moderada:**\n\n1. **Baumgartner fuera de todo el Mundial** (lesión muscular en calentamiento del amistoso vs Túnez). Era el top scorer de Leipzig (13G + 8A en Bundesliga). Rangnick lo calificó como \"una noticia muy amarga para él y para nosotros\". La ausencia afecta la creatividad en zona de creación justo contra el rival más duro del grupo.\n\n2. **Primera actuación poco convincente.** El 3-1 a Jordania se resolvió con un autogol y un penal en el descuento. La narrativa mediática externa (CBS, ESPN, Sports Mole) coincide en que \"el marcador flateó al equipo\".\n\nPor el lado positivo: renovación de Rangnick hasta 2028 fue recibida con euforia interna (\"over the moon\", dijo Alaba), y el ambiente general previo al torneo era de optimismo cauteloso. Pero ese bono de moral ya existía antes del torneo; no es señal nueva post-Grupo J.\n\n**Señal: negativa, leve-moderada para Austria.**\n\n---\n\n### Síntesis de sentimiento\n\n| Dimensión | Argentina | Austria |\n|---|---|---|\n| Moral del grupo | Euforia histórica (Messi récord) | Erosionada (Baumgartner, debut flojo) |\n| Presión mediática | Positiva / expectante | Neutral-escéptica |\n| Ruido interno | Ninguno visible | Ninguno grave, pero hay duda táctica |\n| Reddit / foros | Sin señal específica recuperada | Sin señal específica recuperada |\n\n**Advertencia de doble conteo:** el mercado ya movió a Argentina de 59.9% (modelo) a 65.9%. Parte del diferencial (+6pp) ya absorbe el efecto Messi-hat-trick. El ajuste residual de sentimiento puro es marginal pero real por el lado Austria (Baumgartner + debut poco convincente no están totalmente modelizados como señal de moral).\n\n---\n\nPOSICION: favorecer local (Argentina) — magnitud leve\n\nSources:\n- [Argentina vs. Austria World Cup preview — SI.com](https://www.si.com/soccer/argentina-vs-austria-world-cup-preview-predictions-lineups-6-22-26)\n- [Baumgartner ruled out of World Cup — Bundesliga](https://www.bundesliga.com/en/bundesliga/news/rb-leipzig-christoph-baumgartner-ruled-out-of-world-cup-austria-37670)\n- [Austria World Cup 2026 — FIFA.com](https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/austria-ralf-rangnick-lost-time)\n- [Messi trains alone — Al Jazeera](https://www.aljazeera.com/sports/2026/6/3/messi-trains-alone-as-argentina-hold-first-world-cup-practice-session)\n- [Argentina vs Austria preview — CBS Sports](https://www.cbssports.com/soccer/news/argentina-vs-austria-world-cup-2026-preview-predictions-watch/)\n- [Argentina rival loses key man — OneFootball](https://onefootball.com/en/news/argentina-rival-loses-key-man-for-the-2026-world-cup-42956558)"
+  }
+ },
+ "usage": {
+  "llamadas": 4,
+  "duracion_ms": 270615,
+  "turnos": 19
+ },
+ "override_bajas": false,
+ "model_rates": {
+  "lam": 1.6165347147344078,
+  "mu": 0.5231482437303373,
+  "rho": -0.05407432112585902
+ },
+ "reblend": {
+  "T": 1.00490720654076,
+  "w_market": 0.93,
+  "override_bajas": false
+ }
+}

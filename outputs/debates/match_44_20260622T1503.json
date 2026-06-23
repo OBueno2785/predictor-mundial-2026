@@ -1,0 +1,59 @@
+{
+ "partido": "Jordan vs Algeria",
+ "fecha": "2026-06-23 03:00:00+00:00",
+ "prior": {
+  "xg_home": 0.9757990097716192,
+  "xg_away": 1.823760600185147,
+  "p_home": 0.19340829656984454,
+  "p_draw": 0.2396175898267408,
+  "p_away": 0.5669741136034145
+ },
+ "odds": {
+  "p_home": 0.14895104373888565,
+  "p_draw": 0.22411496414998364,
+  "p_away": 0.6269339921111308,
+  "n_bookies": 24
+ },
+ "model_final": {
+  "p_home": 0.19340829656984454,
+  "p_draw": 0.2396175898267408,
+  "p_away": 0.5669741136034145
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.15210679309131536,
+  "p_draw": 0.22523674492288592,
+  "p_away": 0.6226564619857987,
+  "score_pred": "1-1",
+  "top_scores": "1-1 (10.4%); 1-2 (10.4%); 0-2 (9.4%)",
+  "xg_home": 1.05,
+  "xg_away": 2.15,
+  "p_home_by2": 0.0578,
+  "p_away_by2": 0.3863
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.0,
+  "delta_log_xg_away": 0.0,
+  "confianza": "baja",
+  "bajas_confirmadas": false,
+  "factores": [],
+  "resumen": "Degradado: cuota agotada: You've hit your session limit · resets 1pm (America/Lima)"
+ },
+ "delta_aplicado": {
+  "home": 0.0,
+  "away": 0.0
+ },
+ "rondas": {},
+ "usage": {},
+ "override_bajas": false,
+ "model_rates": {
+  "lam": 0.9742435787100567,
+  "mu": 1.8406764209597963,
+  "rho": -0.05407432112585902
+ },
+ "reblend": {
+  "T": 1.00490720654076,
+  "w_market": 0.93,
+  "override_bajas": false
+ }
+}

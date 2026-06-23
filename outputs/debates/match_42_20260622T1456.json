@@ -1,0 +1,69 @@
+{
+ "partido": "France vs Iraq",
+ "fecha": "2026-06-22 21:00:00+00:00",
+ "prior": {
+  "xg_home": 2.3290263098970105,
+  "xg_away": 0.457130583529783,
+  "p_home": 0.7928850970768746,
+  "p_draw": 0.15407368931772905,
+  "p_away": 0.053041213605396244
+ },
+ "odds": {
+  "p_home": 0.8870461019289353,
+  "p_draw": 0.080706896009842,
+  "p_away": 0.032247002061222725,
+  "n_bookies": 24
+ },
+ "model_final": {
+  "p_home": 0.7928850970768746,
+  "p_draw": 0.15407368931772905,
+  "p_away": 0.053041213605396244
+ },
+ "blend_weight_market": 0.93,
+ "final": {
+  "p_home": 0.8803472168496413,
+  "p_draw": 0.08590811873041779,
+  "p_away": 0.03374466441994094,
+  "score_pred": "2-0",
+  "top_scores": "2-0 (15.6%); 3-0 (14.1%); 1-0 (11.1%)",
+  "xg_home": 2.82,
+  "xg_away": 0.47,
+  "p_home_by2": 0.6706,
+  "p_away_by2": 0.0071
+ },
+ "veredicto": {
+  "delta_log_xg_home": 0.0,
+  "delta_log_xg_away": 0.0,
+  "confianza": "alta",
+  "bajas_confirmadas": false,
+  "factores": [],
+  "resumen": "Sin información nueva que el modelo no vea. France con XI casi completo: Saliba juega (Deschamps descartó riesgo), Tchouameni/Lucas son rotaciones tácticas, no lesiones. Iraq sin bajas nuevas (Jalal Hassan y Yahya ya estaban fuera antes del torneo, incorporados al prior). Los únicos argumentos para mover (necesidad de Iraq de atacar, incentivo French a golear) son blandos y especulativos, y dos de tres agentes sostienen prior. El gap modelo-mercado (+9.4pp) parece sesgo de popularidad sin respaldo verificable; ajustar hacia él sería doble conteo. Mantengo el prior."
+ },
+ "delta_aplicado": {
+  "home": 0.0,
+  "away": 0.0
+ },
+ "rondas": {
+  "ronda1": {
+   "Estadístico": "## Análisis — Agente Estadístico\n\n### Defensa del prior (79.3% France)\n\nEl modelo ya absorbe los factores más relevantes:\n\n- La brecha de calidad France–Iraq es enorme y está bien capturada en los ratings. xG 2.33 vs 0.46 es una asimetría casi máxima en fútbol de selecciones.\n- La forma reciente de Iraq (LLWWDLL en orden cronológico real) ya está en los datos que alimentan el modelo. La caída 0-2 vs Venezuela y 1-4 vs Norway no es información nueva; es el patrón esperado de un equipo de bajo nivel contra rivales de segunda/tercera categoría europea.\n- El empate Iraq 1-1 vs Spain puede parecer señal, pero Spain en amistosos/fecha FIFA suele rotar extensamente. Sin contexto de alineaciones es ruido.\n\n### El gap modelo–mercado (79.3% → 88.7%): señal o sesgo\n\n+9.4pp es un gap grande. El mercado está descontando France con mucha más confianza que el modelo. Hipótesis:\n\n1. **Sesgo de popularidad**: France es un equipo de alto perfil; el público sobrepaga favoritos en partidos con brecha de calidad alta. Documentado empíricamente.\n2. **Información no observable**: alineaciones, lesiones. Si France titula a Mbappé + Dembélé + Giroud/Thuram y el mercado lo sabe, sería legítimo. Pero no hay esa información en el prompt.\n3. **Iraq eliminado de facto**: 0 pts + DG -3, el mercado puede estar sobreajustando la desesperación de Iraq como señal negativa para Iraq, cuando eso ya está capturado en sus ratings de forma.\n\n### Contrapunto al \"más goles\"\n\nFrance tiene 3 pts y está en posición 2ª. No necesita goleada; necesita no perder. Eso puede traducirse en gestión del partido y menor intensidad ofensiva en el segundo tiempo. El modelo no captura incentivos tácticos de grupo, lo cual podría ser un argumento *en contra* de superar el xG de 2.33.\n\n### Conclusión\n\nSin información nueva sobre alineaciones o lesiones, el gap de +9.4pp del mercado no tiene respaldo cuantificable más allá de sesgo de popularidad. El prior de 79.3% / xG 2.33–0.46 es una estimación sólida y no requiere ajuste.\n\n**POSICION: mantener prior — magnitud nula**",
+   "Plantel/Noticias": "---\n\n## Análisis — Agente de Plantel y Noticias | France vs Iraq | 22-jun-2026\n\n### 1. Lesiones y suspensiones\n\n**France:**\n- **Saliba (CB):** juega con molestias físicas desde la fase previa. Deschamps las minimizó públicamente (\"no hay riesgo de lesión\"). Jugó los 90' vs Senegal → no es baja, pero sería menos explosivo en presión alta.\n- **Tchouameni:** posiblemente descansado; Manu Koné entraría en su lugar. Rotación táctica, no lesión.\n- **Lucas Hernandez:** podría ceder su puesto a Digne. Ídem.\n- Mbappé, Maignan, Dembele, Upamecano: **sin novedad**. Dembele incluso se recuperó del golpe de la J1.\n\n**Iraq:**\n- Capitán **Jalal Hassan**: baja desde la convocatoria de play-off (lesión previa al torneo, ya incorporada al prior).\n- Ahmed Yahya (LB): igual, baja conocida desde antes del torneo.\n- Sin nuevas bajas confirmadas para este partido.\n\n### 2. Alineaciones probables\n\n**France:** Maignan — Kounde, Saliba, Upamecano, Digne — Rabiot, Koné — Dembele, Olise, Barcola — Mbappé\n*(XI cercano al máximo, con 2 cambios de gestión: Koné y Digne)*\n\n**Iraq:** Basil — Ali, Tahseen, Hashem, Doski — Bayesh, Al-Ammari, Iqbal, Ali Jasim — Hussein, Al-Hamadi\n*(XI sin alteraciones respecto al debut)*\n\n### 3. Conflictos internos / clima de vestuario\n\nSin señal nueva en ninguno de los dos equipos.\n\n### 4. Fatiga / descanso\n\nAmbos equipos tuvieron 6 días entre la J1 (16-jun) y este partido (22-jun). Reposo estándar, sin viajes largos intercontinentales. Sin señal diferencial.\n\n### 5. Incentivos de grupo\n\n| Equipo | Situación | Lectura |\n|--------|-----------|---------|\n| **France** (2º, 3 pts) | Una victoria prácticamente asegura el liderato; les queda vs Norway (fuerte) en J3. Deschamps tiene incentivo real para ganar con amplitud y descansar titulares en J3. | **Más intensidad de lo normal**, no rotación. |\n| **Iraq** (4º, 0 pts) | Eliminar derrota = queda fuera del top-2 y depende del GD. Necesitan resultado → jugarán con línea alta y atacarán → se exponen en transición. | **Más abierto de lo usual para Iraq**. |\n\nLa asimetría de incentivos favorece que Iraq salga a buscar el partido (abre espacios) y que France tenga máxima motivación para golear y consolidar posición antes de J3. Esto **no estaba incorporado** en la forma base del modelo → señal neta hacia más goles y dominancia French.\n\n### 6. Brechas modelo vs mercado\n\nEl modelo da France 79.3%; el mercado 88.7% (+9.4 pp). No encontré información que el modelo desconociera y que justifique esa brecha completa; sin embargo, la combinación Iraq-sin-puntos + desperation attack + alineación France casi completa hace plausible que el mercado esté cerca de lo correcto.\n\n---\n\n**POSICION: favorecer local | más goles — magnitud leve**\n*(sin bajas de impacto en France; Iraq con necesidad de atacar abre el partido; France incentivada a golear para el GD; la señal es modesta pero coherente — confirma el sesgo del mercado sobre el prior, sin justificar los 9 pp completos)*\n\n---\n\n**Sources:**\n- [France XI vs Iraq — Yahoo Sports](https://sports.yahoo.com/articles/france-xi-vs-iraq-confirmed-103715150.html)\n- [Team News: France vs Iraq — Sports Mole](https://www.sportsmole.co.uk/football/france/world-cup-2026/team-news/france-vs-iraq-injury-suspension-list-predicted-xis--world-cup-2026_599664.html)\n- [Deschamps Dismisses Saliba Injury Fears — FOX Sports](https://www.foxsports.com/stories/soccer/william-saliba-hands-france-massive-injury-lift-as-didier-deschamps-issues-blunt-selection-warning-over-ousmane-dembele)\n- [Group I standings — Wikipedia](https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I)\n- [France vs Iraq Preview — Goal.com](https://www.goal.com/en/news/france-iraq-fifa-world-cup-preview/blt7799929ae5686d5d)\n- [Iraq squad tracker — Olympics.com](https://www.olympics.com/en/news/fifa-world-cup-2026-iraq-players-squad-list-key-stats-schedule)",
+   "Sentimiento": "---\n\n## Agente de Sentimiento — France vs Iraq\n\n### Francia\n\nClima sin fricciones. La prensa francesa y anglosajona refleja confianza alta pero no arrogancia tras el 3-1 a Senegal. Mbappé está en racha (2 goles en jornada 1, persiguiendo el récord histórico de la Copa del Mundo con 14 goles) y el equipo da señales de cohesión. Deschamps confirmado como su último torneo, lo que añade narrativa motivacional interna sin tensión. Sin filtraciones de conflicto de vestuario, sin lesiones de último minuto reportadas. Clima: **neutro-positivo, rutinario**.\n\n### Iraq\n\nSeñal más interesante aquí, pero ambigua. El elemento dominante es el orgullo histórico: **primera Copa del Mundo en 40 años**, ampliamente cubierto en medios árabes y australianos (por Arnold). Eso actúa como escudo emocional: la derrota 4-1 ante Noruega no generó pánico ni crisis, sino el relato del \"underdog que lucha\". Arnold salió en prensa con mensajes deliberadamente tranquilizadores (\"We fight until the end\", \"no reason to panic\"). Sin embargo, el 4-1 dejó expuesto problemas defensivos estructurales (pase atrás que derivó en autogol) que la narrativa positiva no puede corregir. La presión existe —necesitan puntos— pero no hay señal de colapso grupal.\n\n### Evaluación cruzada\n\nNinguna señal es extrema ni verificable en múltiples fuentes de forma convergente que no esté ya capturada por el prior estadístico y el mercado. El diferencial modelo (79.3%) → mercado (88.7%) es ya sustancial; el sentimiento no aporta fundamento adicional para moverlo en ninguna dirección. El factor \"40 años sin Mundial\" de Iraq es real pero históricamente este tipo de carga emocional no compensa la brecha de calidad frente a selecciones top.\n\n**Sin señal nueva que justifique ajuste.**\n\nPOSICION: mantener prior — magnitud nula\n\n---\n\nSources:\n- [Arnold Sees Positives in Iraq's Opening World Cup Loss to Norway](https://english.aawsat.com/sports/5285093-arnold-sees-positives-iraq%E2%80%99s-opening-world-cup-loss-norway)\n- [Arnold reacts to Iraq's 4-1 loss to Norway: 'We fight until the end'](https://www.iraqinews.com/iraq/iraq-norway-world-cup-match-report-arnold-controversy-2026/)\n- [France vs Iraq FIFA World Cup 2026 Preview – Al Jazeera](https://www.aljazeera.com/sports/2026/6/21/mbappe-france-play-iraq-in-world-cup-match-prediction-team-news-lineups)\n- [Iraq 2026 World Cup preview – World Soccer Talk](https://worldsoccertalk.com/world-cup/iraq-2026-world-cup-preview-squad-breakdown-key-player-and-tactical-analysis/)"
+  }
+ },
+ "usage": {
+  "llamadas": 4,
+  "duracion_ms": 226367,
+  "turnos": 17
+ },
+ "override_bajas": false,
+ "model_rates": {
+  "lam": 2.393425633705999,
+  "mu": 0.44341058721384,
+  "rho": -0.05407432112585902
+ },
+ "reblend": {
+  "T": 1.00490720654076,
+  "w_market": 0.93,
+  "override_bajas": false
+ }
+}

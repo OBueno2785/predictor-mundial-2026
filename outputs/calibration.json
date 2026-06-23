@@ -1,6 +1,6 @@
 {
- "temperature": 1.0449191987949356,
- "n_matches": 268,
+ "temperature": 1.00490720654076,
+ "n_matches": 288,
  "tournaments": [
   "Mundial 2022",
   "Copa Asia 2024",
@@ -14,8 +14,8 @@
  "rps_cal": 0.17557478434975657,
  "log_loss_raw": 0.9325194050167842,
  "log_loss_cal": 0.9325108558455204,
- "n_mundial": 24,
+ "n_mundial": 44,
  "fuente": "backtest + Mundial (out-of-sample)",
- "goals_mult": 1.1216814696104367,
- "goals_n": 24
+ "goals_mult": 1.1351235867527398,
+ "goals_n": 44
 }
